@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "minecraft:camo_snow" } ],
+    "humanoid_leggings": [ { "texture": "minecraft:camo_snow" } ]
+  }
+}
